@@ -17,7 +17,11 @@ preferred-citation:
   type: article
   title: "Numerical integration of intracule pair densities with optimized multicenter grids"
   journal: "J. Chem. Phys."
-  status: submitted
+  status: "Published."
+  year: "2026"
+  vol.: "165"
+  num.: "22"
+  DOI: 10.1063/5.0363068
   authors:
     - family-names: Ylla
       given-names: Markel
