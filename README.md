@@ -10,7 +10,7 @@ Reference implementation accompanying the paper:
 
 > M. Ylla, J. M. Ugalde, E. Matito and E. Ramos-Cordoba, "Numerical integration
 > of intracule pair densities with optimized multicenter grids",
-> *J. Chem. Phys.* (submitted).
+> J. Chem. Phys. 165, 224113 (2026).
 
 Test data for the larger examples: https://doi.org/10.5281/zenodo.23184299
 
